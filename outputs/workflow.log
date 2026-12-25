@@ -7,7 +7,7 @@ filtering
   Extra inputs are not permitted [type=extra_forbidden, input_value={'ai_score_threshold': 4....'time_window_hours': 72}, input_type=dict]
     For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
 Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/src/storage/manager.py", line 95, in load_config
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/src/storage/manager.py", line 120, in load_config
     return Config.model_validate(data)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pydantic/main.py", line 792, in model_validate
@@ -45,7 +45,7 @@ Traceback (most recent call last):
   File "/home/runner/work/Horizon01/Horizon01/scripts/run_topic_collector.py", line 552, in collect_with_horizon
     config = storage.load_config()
              ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/src/storage/manager.py", line 97, in load_config
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/src/storage/manager.py", line 122, in load_config
     raise ConfigError(
 src.storage.manager.ConfigError: Configuration validation failed for data/config.json
 Details: 2 validation errors for Config
